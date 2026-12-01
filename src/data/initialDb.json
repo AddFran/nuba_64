@@ -1,0 +1,2587 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "Andrea Salazar",
+      "email": "admin@nuba.pe",
+      "password": "demo123",
+      "role": "admin",
+      "phone": "951000001",
+      "city": "Lima",
+      "doctorId": null
+    },
+    {
+      "id": "u-maria",
+      "name": "María Quispe Huanca",
+      "email": "maria.quispe@nuba.pe",
+      "phone": "951111222",
+      "city": "Puno",
+      "password": "demo123",
+      "role": "patient",
+      "doctorId": null
+    },
+    {
+      "id": "u-carlos",
+      "name": "Carlos Delgado Ramos",
+      "email": "carlos.delgado@nuba.pe",
+      "phone": "987654321",
+      "city": "Lima",
+      "password": "demo123",
+      "role": "patient",
+      "doctorId": null
+    },
+    {
+      "id": "u-rosa",
+      "name": "Rosa Mamani Choque",
+      "email": "rosa.mamani@nuba.pe",
+      "phone": "951333444",
+      "city": "Arequipa",
+      "password": "demo123",
+      "role": "patient",
+      "doctorId": null
+    },
+    {
+      "id": "u-jorge",
+      "name": "Jorge Pinto Vilca",
+      "email": "jorge.pinto@nuba.pe",
+      "phone": "984112233",
+      "city": "Puno",
+      "password": "demo123",
+      "role": "patient",
+      "doctorId": null
+    },
+    {
+      "id": "u-ana",
+      "name": "Ana Luque Torres",
+      "email": "ana.luque@nuba.pe",
+      "phone": "956778899",
+      "city": "Lima",
+      "password": "demo123",
+      "role": "patient",
+      "doctorId": null
+    },
+    {
+      "id": "u-d1",
+      "name": "Dra. Valeria Quispe Mamani",
+      "email": "valeria.quispe@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "999100101",
+      "city": "Lima",
+      "doctorId": "d1"
+    },
+    {
+      "id": "u-d2",
+      "name": "Dr. Andrés Huamán Rojas",
+      "email": "andres.huaman@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "959200202",
+      "city": "Arequipa",
+      "doctorId": "d2"
+    },
+    {
+      "id": "u-d3",
+      "name": "Dra. Camila Flores Delgado",
+      "email": "camila.flores@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "987300303",
+      "city": "Lima",
+      "doctorId": "d3"
+    },
+    {
+      "id": "u-d4",
+      "name": "Dr. José Luis Ccama",
+      "email": "jose.ccama@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "951400404",
+      "city": "Puno",
+      "doctorId": "d4"
+    },
+    {
+      "id": "u-d5",
+      "name": "Dra. Lucía Apaza Condori",
+      "email": "lucia.apaza@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "951500505",
+      "city": "Puno",
+      "doctorId": "d5"
+    },
+    {
+      "id": "u-d6",
+      "name": "Dr. Mateo Ríos Vargas",
+      "email": "mateo.rios@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "998600606",
+      "city": "Lima",
+      "doctorId": "d6"
+    },
+    {
+      "id": "u-d7",
+      "name": "Dra. Elena Chávez Paredes",
+      "email": "elena.chavez@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "959700707",
+      "city": "Arequipa",
+      "doctorId": "d7"
+    },
+    {
+      "id": "u-d8",
+      "name": "Dr. Ricardo Mendoza Silva",
+      "email": "ricardo.mendoza@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "951800808",
+      "city": "Puno",
+      "doctorId": "d8"
+    },
+    {
+      "id": "u-d9",
+      "name": "Dra. Sofía Beltrán Núñez",
+      "email": "sofia.beltran@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "987900909",
+      "city": "Lima",
+      "doctorId": "d9"
+    },
+    {
+      "id": "u-d10",
+      "name": "Dr. Hugo Ticona Alejo",
+      "email": "hugo.ticona@nuba.pe",
+      "password": "demo123",
+      "role": "doctor",
+      "phone": "959101010",
+      "city": "Arequipa",
+      "doctorId": "d10"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "userId": "u-d1",
+      "name": "Dra. Valeria Quispe Mamani",
+      "specialty": "Cardiología",
+      "city": "Lima",
+      "price": 180,
+      "cmp": "45821",
+      "clinic": "CardioSalud Jesús María",
+      "address": "Av. Salaverry 1234, Jesús María, Lima",
+      "bio": "Cardióloga clínica enfocada en hipertensión y prevención. Revisa electrocardiogramas en consulta y hace seguimiento presencial o por teleconsulta.",
+      "phone": "999100101",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "education": "Universidad Nacional Mayor de San Marcos (UNMSM)",
+      "experienceYears": 12,
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "userId": "u-d2",
+      "name": "Dr. Andrés Huamán Rojas",
+      "specialty": "Cardiología",
+      "city": "Arequipa",
+      "price": 160,
+      "cmp": "51290",
+      "clinic": "Clínica Arequipa",
+      "address": "Av. Bolognesi 305, Cercado, Arequipa",
+      "bio": "Atiende control cardiovascular de adultos en Arequipa. Explica resultados de holter y perfil lipídico en un lenguaje claro.",
+      "phone": "959200202",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "userId": "u-d3",
+      "name": "Dra. Camila Flores Delgado",
+      "specialty": "Dermatología",
+      "city": "Lima",
+      "price": 140,
+      "cmp": "62314",
+      "clinic": "Instituto de la Piel Miraflores",
+      "address": "Calle Schell 450, Miraflores, Lima",
+      "bio": "Dermatóloga de adultos y adolescentes. Trabaja acné, dermatitis y control de lunares con planes que se pueden seguir en casa.",
+      "phone": "987300303",
+      "modalities": [
+        "presencial"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "userId": "u-d4",
+      "name": "Dr. José Luis Ccama",
+      "specialty": "Dermatología",
+      "city": "Puno",
+      "price": 90,
+      "cmp": "70112",
+      "clinic": "Centro Derma Titicaca",
+      "address": "Jr. Lima 348, Puno",
+      "bio": "Dermatólogo en el centro de Puno. Atiende alergias de piel por el clima de altura y ofrece teleconsulta de seguimiento.",
+      "phone": "951400404",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "userId": "u-d5",
+      "name": "Dra. Lucía Apaza Condori",
+      "specialty": "Pediatría",
+      "city": "Puno",
+      "price": 80,
+      "cmp": "33870",
+      "clinic": "Clínica Puno Salud",
+      "address": "Av. El Sol 712, Puno",
+      "bio": "Pediatra de control de niño sano, fiebre e infecciones respiratorias. Las familias pueden atenderse en consultorio o por videollamada.",
+      "phone": "951500505",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "userId": "u-d6",
+      "name": "Dr. Mateo Ríos Vargas",
+      "specialty": "Pediatría",
+      "city": "Lima",
+      "price": 150,
+      "cmp": "44765",
+      "clinic": "Clínica San Borja",
+      "address": "Av. Javier Prado Este 1420, San Borja, Lima",
+      "bio": "Pediatra en San Borja. Hace controles de crecimiento y orientación a madres y padres primerizos, con cita presencial.",
+      "phone": "998600606",
+      "modalities": [
+        "presencial"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "userId": "u-d7",
+      "name": "Dra. Elena Chávez Paredes",
+      "specialty": "Medicina General",
+      "city": "Arequipa",
+      "price": 70,
+      "cmp": "29041",
+      "clinic": "Consultorio Yanahuara",
+      "address": "Calle Misti 218, Yanahuara, Arequipa",
+      "bio": "Médico general para controles, recetas y órdenes de examen. Deriva a especialidad cuando el caso lo necesita.",
+      "phone": "959700707",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": false,
+              "booked": true
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "userId": "u-d8",
+      "name": "Dr. Ricardo Mendoza Silva",
+      "specialty": "Medicina General",
+      "city": "Puno",
+      "price": 60,
+      "cmp": "18553",
+      "clinic": "Policlínico Laykakota",
+      "address": "Jr. Deustua 155, Puno",
+      "bio": "Médico general en Puno. Su perfil está suspendido mientras el equipo de NUBA revisa la documentación del consultorio.",
+      "phone": "951800808",
+      "modalities": [
+        "presencial"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "suspended",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "userId": "u-d9",
+      "name": "Dra. Sofía Beltrán Núñez",
+      "specialty": "Psicología",
+      "city": "Lima",
+      "price": 120,
+      "cmp": "CPSP-18440",
+      "clinic": "Centro Mente Clara",
+      "address": "Av. Conquistadores 580, San Isidro, Lima",
+      "bio": "Psicóloga clínica. Acompaña ansiedad, estrés laboral y procesos de adaptación, en consultorio o por teleconsulta.",
+      "phone": "987900909",
+      "modalities": [
+        "presencial",
+        "teleconsulta"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": true,
+      "status": "active",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "userId": "u-d10",
+      "name": "Dr. Hugo Ticona Alejo",
+      "specialty": "Odontología",
+      "city": "Arequipa",
+      "price": 100,
+      "cmp": "COP-22817",
+      "clinic": "Sonrisa Cayma",
+      "address": "Av. Ejército 910, Cayma, Arequipa",
+      "bio": "Odontólogo general recién registrado en NUBA. Su colegiatura está pendiente de aprobación por el administrador.",
+      "phone": "959101010",
+      "modalities": [
+        "presencial"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "verified": false,
+      "status": "pending",
+      "schedule": [
+        {
+          "date": "2026-12-01",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": false,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "slots": [
+            {
+              "time": "09:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "10:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "11:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "15:00",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "16:30",
+              "available": true,
+              "booked": false
+            },
+            {
+              "time": "18:00",
+              "available": true,
+              "booked": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a-u1",
+      "patientId": "u-maria",
+      "doctorId": "d1",
+      "date": "2026-12-01",
+      "time": "10:00",
+      "modality": "presencial",
+      "status": "scheduled",
+      "price": 180,
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u2",
+      "patientId": "u-carlos",
+      "doctorId": "d1",
+      "date": "2026-12-01",
+      "time": "15:00",
+      "modality": "teleconsulta",
+      "status": "scheduled",
+      "price": 180,
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u3",
+      "patientId": "u-maria",
+      "doctorId": "d5",
+      "date": "2026-12-03",
+      "time": "09:00",
+      "modality": "teleconsulta",
+      "status": "scheduled",
+      "price": 80,
+      "createdAt": "2026-12-03T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u4",
+      "patientId": "u-carlos",
+      "doctorId": "d2",
+      "date": "2026-12-02",
+      "time": "11:30",
+      "modality": "presencial",
+      "status": "scheduled",
+      "price": 160,
+      "createdAt": "2026-12-02T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u5",
+      "patientId": "u-rosa",
+      "doctorId": "d4",
+      "date": "2026-12-04",
+      "time": "15:00",
+      "modality": "presencial",
+      "status": "scheduled",
+      "price": 90,
+      "createdAt": "2026-12-04T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u6",
+      "patientId": "u-ana",
+      "doctorId": "d3",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "modality": "presencial",
+      "status": "scheduled",
+      "price": 140,
+      "createdAt": "2026-12-02T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-u7",
+      "patientId": "u-jorge",
+      "doctorId": "d7",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "modality": "presencial",
+      "status": "scheduled",
+      "price": 70,
+      "createdAt": "2026-12-05T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-c1",
+      "patientId": "u-maria",
+      "doctorId": "d9",
+      "date": "2026-11-12",
+      "time": "10:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 120,
+      "createdAt": "2026-11-12T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c2",
+      "patientId": "u-maria",
+      "doctorId": "d6",
+      "date": "2026-11-20",
+      "time": "11:30",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 150,
+      "createdAt": "2026-11-20T14:00:00.000Z",
+      "reviewed": false
+    },
+    {
+      "id": "a-c3",
+      "patientId": "u-carlos",
+      "doctorId": "d7",
+      "date": "2026-11-18",
+      "time": "09:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 70,
+      "createdAt": "2026-11-18T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c4",
+      "patientId": "u-rosa",
+      "doctorId": "d9",
+      "date": "2026-11-08",
+      "time": "16:30",
+      "modality": "teleconsulta",
+      "status": "completed",
+      "price": 120,
+      "createdAt": "2026-11-08T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c5",
+      "patientId": "u-jorge",
+      "doctorId": "d1",
+      "date": "2026-11-15",
+      "time": "09:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 180,
+      "createdAt": "2026-11-15T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c6",
+      "patientId": "u-ana",
+      "doctorId": "d1",
+      "date": "2026-11-05",
+      "time": "16:30",
+      "modality": "teleconsulta",
+      "status": "completed",
+      "price": 180,
+      "createdAt": "2026-11-05T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c7",
+      "patientId": "u-carlos",
+      "doctorId": "d1",
+      "date": "2026-10-28",
+      "time": "11:30",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 180,
+      "createdAt": "2026-10-28T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c8",
+      "patientId": "u-rosa",
+      "doctorId": "d3",
+      "date": "2026-11-11",
+      "time": "15:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 140,
+      "createdAt": "2026-11-11T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c9",
+      "patientId": "u-ana",
+      "doctorId": "d3",
+      "date": "2026-10-22",
+      "time": "10:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 140,
+      "createdAt": "2026-10-22T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c10",
+      "patientId": "u-jorge",
+      "doctorId": "d5",
+      "date": "2026-11-09",
+      "time": "15:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 80,
+      "createdAt": "2026-11-09T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c11",
+      "patientId": "u-maria",
+      "doctorId": "d5",
+      "date": "2026-10-30",
+      "time": "10:00",
+      "modality": "teleconsulta",
+      "status": "completed",
+      "price": 80,
+      "createdAt": "2026-10-30T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c12",
+      "patientId": "u-ana",
+      "doctorId": "d2",
+      "date": "2026-11-02",
+      "time": "09:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 160,
+      "createdAt": "2026-11-02T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c13",
+      "patientId": "u-jorge",
+      "doctorId": "d4",
+      "date": "2026-11-14",
+      "time": "11:30",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 90,
+      "createdAt": "2026-11-14T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c14",
+      "patientId": "u-carlos",
+      "doctorId": "d6",
+      "date": "2026-10-19",
+      "time": "15:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 150,
+      "createdAt": "2026-10-19T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c15",
+      "patientId": "u-rosa",
+      "doctorId": "d2",
+      "date": "2026-11-21",
+      "time": "18:00",
+      "modality": "teleconsulta",
+      "status": "completed",
+      "price": 160,
+      "createdAt": "2026-11-21T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-c16",
+      "patientId": "u-ana",
+      "doctorId": "d6",
+      "date": "2026-11-03",
+      "time": "09:00",
+      "modality": "presencial",
+      "status": "completed",
+      "price": 150,
+      "createdAt": "2026-11-03T14:00:00.000Z",
+      "reviewed": true
+    },
+    {
+      "id": "a-x1",
+      "patientId": "u-maria",
+      "doctorId": "d3",
+      "date": "2026-11-22",
+      "time": "16:30",
+      "modality": "presencial",
+      "status": "cancelled",
+      "price": 140,
+      "createdAt": "2026-11-22T14:00:00.000Z",
+      "reviewed": false
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-a-c1",
+      "doctorId": "d9",
+      "patientId": "u-maria",
+      "patientName": "María Quispe Huanca",
+      "appointmentId": "a-c1",
+      "rating": 5,
+      "comment": "Me sentí escuchada. La sesión fue clara y salí con herramientas concretas para la ansiedad.",
+      "date": "2026-11-12"
+    },
+    {
+      "id": "r-a-c3",
+      "doctorId": "d7",
+      "patientId": "u-carlos",
+      "patientName": "Carlos Delgado Ramos",
+      "appointmentId": "a-c3",
+      "rating": 4,
+      "comment": "Atención puntual y una explicación sencilla del tratamiento. El consultorio es pequeño, pero está ordenado.",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "r-a-c4",
+      "doctorId": "d9",
+      "patientId": "u-rosa",
+      "patientName": "Rosa Mamani Choque",
+      "appointmentId": "a-c4",
+      "rating": 5,
+      "comment": "La teleconsulta fue estable y muy humana. La recomiendo para seguimiento.",
+      "date": "2026-11-08"
+    },
+    {
+      "id": "r-a-c5",
+      "doctorId": "d1",
+      "patientId": "u-jorge",
+      "patientName": "Jorge Pinto Vilca",
+      "appointmentId": "a-c5",
+      "rating": 5,
+      "comment": "Revisó mis exámenes con calma y ajustó la medicación para la presión.",
+      "date": "2026-11-15"
+    },
+    {
+      "id": "r-a-c6",
+      "doctorId": "d1",
+      "patientId": "u-ana",
+      "patientName": "Ana Luque Torres",
+      "appointmentId": "a-c6",
+      "rating": 5,
+      "comment": "La consulta virtual fue ordenada. Me explicó las señales de alerta sin alarmarme.",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "r-a-c7",
+      "doctorId": "d1",
+      "patientId": "u-carlos",
+      "patientName": "Carlos Delgado Ramos",
+      "appointmentId": "a-c7",
+      "rating": 4,
+      "comment": "Buen diagnóstico. La espera en sala fue algo larga, pero la consulta valió la pena.",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "r-a-c8",
+      "doctorId": "d3",
+      "patientId": "u-rosa",
+      "patientName": "Rosa Mamani Choque",
+      "appointmentId": "a-c8",
+      "rating": 5,
+      "comment": "Trató mi dermatitis con un plan claro. La piel mejoró en dos semanas.",
+      "date": "2026-11-11"
+    },
+    {
+      "id": "r-a-c9",
+      "doctorId": "d3",
+      "patientId": "u-ana",
+      "patientName": "Ana Luque Torres",
+      "appointmentId": "a-c9",
+      "rating": 4,
+      "comment": "Profesional y cuidadosa. Me indicó productos que sí consigo en Lima.",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "r-a-c10",
+      "doctorId": "d5",
+      "patientId": "u-jorge",
+      "patientName": "Jorge Pinto Vilca",
+      "appointmentId": "a-c10",
+      "rating": 5,
+      "comment": "Llevé a mi hijo y tuvo mucha paciencia. Explicó la fiebre sin prisas.",
+      "date": "2026-11-09"
+    },
+    {
+      "id": "r-a-c11",
+      "doctorId": "d5",
+      "patientId": "u-maria",
+      "patientName": "María Quispe Huanca",
+      "appointmentId": "a-c11",
+      "rating": 4,
+      "comment": "Útil para un control rápido desde Puno. El tiempo de consulta se quedó un poco corto.",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "r-a-c12",
+      "doctorId": "d2",
+      "patientId": "u-ana",
+      "patientName": "Ana Luque Torres",
+      "appointmentId": "a-c12",
+      "rating": 5,
+      "comment": "En Arequipa se agradece un cardiólogo tan claro. Salí con indicaciones por escrito.",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "r-a-c13",
+      "doctorId": "d4",
+      "patientId": "u-jorge",
+      "patientName": "Jorge Pinto Vilca",
+      "appointmentId": "a-c13",
+      "rating": 4,
+      "comment": "Buen trato en Puno y un precio justo. El seguimiento lo haré por teleconsulta.",
+      "date": "2026-11-14"
+    },
+    {
+      "id": "r-a-c14",
+      "doctorId": "d6",
+      "patientId": "u-carlos",
+      "patientName": "Carlos Delgado Ramos",
+      "appointmentId": "a-c14",
+      "rating": 5,
+      "comment": "Muy atento con mi sobrino. La clínica de San Borja es fácil de ubicar.",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "r-a-c15",
+      "doctorId": "d2",
+      "patientId": "u-rosa",
+      "patientName": "Rosa Mamani Choque",
+      "appointmentId": "a-c15",
+      "rating": 4,
+      "comment": "Resolvió mis dudas del holter y se conectó a la hora exacta.",
+      "date": "2026-11-21"
+    },
+    {
+      "id": "r-a-c16",
+      "doctorId": "d6",
+      "patientId": "u-ana",
+      "patientName": "Ana Luque Torres",
+      "appointmentId": "a-c16",
+      "rating": 4,
+      "comment": "El control de crecimiento fue completo. Me hubiera gustado un poco más de tiempo para preguntas.",
+      "date": "2026-11-03"
+    }
+  ]
+}
